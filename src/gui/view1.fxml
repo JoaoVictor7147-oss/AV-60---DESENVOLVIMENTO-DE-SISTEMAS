@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane prefHeight="500.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.viewcontroller">
+   <children>
+      <Circle fx:id="azul" fill="DODGERBLUE" layoutX="257.0" layoutY="260.0" radius="80.0" stroke="BLACK" strokeType="INSIDE" />
+      <Button layoutX="14.0" layoutY="18.0" mnemonicParsing="false" onAction="#switchScene2" text="tela2" />
+      <Button layoutX="14.0" layoutY="46.0" mnemonicParsing="false" onAction="#switchScene3" text="tela3" />
+      <Button layoutX="14.0" layoutY="78.0" mnemonicParsing="false" onAction="#switchScene4" text="tela4" />
+      <Button layoutX="21.0" layoutY="248.0" mnemonicParsing="false" onAction="#OnLeftDirectionazul" text="esquerda" />
+      <Button layoutX="219.0" layoutY="432.0" mnemonicParsing="false" onAction="#OnDownDirectionazul" text="baixo" />
+      <Button layoutX="219.0" layoutY="66.0" mnemonicParsing="false" onAction="#OnUpDirectionazul" text="cima" />
+      <Button layoutX="416.0" layoutY="260.0" mnemonicParsing="false" onAction="#OnRightDirectionazul" text="direita" />
+      <Label layoutX="232.0" layoutY="30.0" text="Tela1" />
+   </children>
+</AnchorPane>
